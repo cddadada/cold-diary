@@ -1,0 +1,66 @@
+# Flutter/Dart
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+pubspec.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.metadata
+.settings/
+
+# macOS
+.DS_Store
+
+# Android/Android Studio
+android/app/debug
+android/app/profile
+android/.gradle
+android/local.properties
+android/**/GeneratedPluginRegistrant.java
+android/captures/
+android/**/*.iml
+android/**/*.hprof
+
+# iOS/Xcode
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Generated.xcconfig
+ios/Flutter/app.flx
+ios/Flutter/app.zip
+ios/Flutter/flutter_assets/
+ios/Flutter/flutter_export_environment.sh
+ios/.symlinks/
+ios/Pods/
+ios/.generated/
+ios/*.xcworkspace
+!default xcworkspace
+
+# Firebase
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+
+# API keys (安全敏感)
+lib/config/api_keys.dart
+**/secrets/
+
+# Test coverage
+coverage/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*~
