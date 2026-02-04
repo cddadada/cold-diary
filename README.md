@@ -2,6 +2,11 @@
 
 > **热的情绪，冷的逻辑** —— 把"混沌的你"转译成"可理解的你"
 
+## 项目位置
+
+**本地路径**: `/Users/cdya/Documents/开发/cold-diary-dev`
+**远程仓库**: https://github.com/cddadada/cold-diary
+
 ## 项目简介
 
 冷日记是一个AI驱动的自我建模系统，通过苏格拉底式对话帮助自我提升爱好者深度觉察自己。
