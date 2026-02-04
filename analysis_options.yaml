@@ -1,0 +1,14 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # 避免打印语句
+    avoid_print: true
+    # 总是使用const构造函数
+    prefer_const_constructors: true
+    # 总是声明类型
+    always_declare_return_types: true
+    # 避免late关键字
+    avoid_slow_async_io: true
+    # 避免类型推断
+    always_specify_types: false # 可选，根据团队风格
